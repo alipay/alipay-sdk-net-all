@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string Key { get; set; }
 
         /// <summary>
+        /// 素材名称
+        /// </summary>
+        [XmlElement("name")]
+        public string Name { get; set; }
+
+        /// <summary>
         /// 是否原生
         /// </summary>
         [XmlElement("native_flag")]

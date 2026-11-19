@@ -18,7 +18,7 @@ namespace Aop.Api.Domain
         public List<string> Competitor { get; set; }
 
         /// <summary>
-        /// 数据库类型
+        /// 竞对数据库分类文本，取自Salesforce竞对记录的业务配置，例如KV；该配置可扩展，海图按文本保存，不限定固定枚举值。
         /// </summary>
         [XmlElement("db_type")]
         public string DbType { get; set; }

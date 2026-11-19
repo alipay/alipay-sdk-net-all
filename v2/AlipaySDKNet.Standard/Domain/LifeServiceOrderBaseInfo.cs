@@ -22,6 +22,18 @@ namespace Aop.Api.Domain
         public string OrderCreateTime { get; set; }
 
         /// <summary>
+        /// 订单结束时间
+        /// </summary>
+        [XmlElement("order_end_time")]
+        public string OrderEndTime { get; set; }
+
+        /// <summary>
+        /// 订单开始时间
+        /// </summary>
+        [XmlElement("order_start_time")]
+        public string OrderStartTime { get; set; }
+
+        /// <summary>
         /// 订单状态
         /// </summary>
         [XmlElement("order_status")]

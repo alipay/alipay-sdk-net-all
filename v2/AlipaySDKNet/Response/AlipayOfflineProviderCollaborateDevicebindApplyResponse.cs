@@ -33,7 +33,7 @@ namespace Aop.Api.Response
         public string DeviceSn { get; set; }
 
         /// <summary>
-        /// true-在白名单中，false-不在白名单中，如果在白名单中设备是直接绑定的，不在白名单中设备需要绑定卖进方案
+        /// true-在白名单中，false-不在白名单中，如果在白名单中设备是直接绑定的，不在白名单中设备需要绑定卖进方案，碰如意设备不需要激活卖进任务，不在白名单中也会跳过卖进方案激活
         /// </summary>
         [XmlElement("in_white_list")]
         public bool InWhiteList { get; set; }

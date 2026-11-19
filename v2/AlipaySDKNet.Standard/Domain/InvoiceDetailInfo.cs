@@ -29,6 +29,18 @@ namespace Aop.Api.Domain
         public InvoiceDeliverInfo InvoiceDeliverInfo { get; set; }
 
         /// <summary>
+        /// 开票失败原因
+        /// </summary>
+        [XmlElement("invoice_fail_reason")]
+        public string InvoiceFailReason { get; set; }
+
+        /// <summary>
+        /// 发票开通成功时间
+        /// </summary>
+        [XmlElement("invoice_issuance_time")]
+        public string InvoiceIssuanceTime { get; set; }
+
+        /// <summary>
         /// 发票开票人信息
         /// </summary>
         [XmlElement("invoice_issuer_info")]
@@ -58,6 +70,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("invoice_modified_time")]
         public string InvoiceModifiedTime { get; set; }
+
+        /// <summary>
+        /// 税局原始发票单号
+        /// </summary>
+        [XmlElement("invoice_no")]
+        public string InvoiceNo { get; set; }
 
         /// <summary>
         /// 发票备注与展示控制

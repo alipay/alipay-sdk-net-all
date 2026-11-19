@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class AlipayCommerceMedicalInquiryServiceSyncModel : AopObject
     {
         /// <summary>
+        /// 所有服务信息
+        /// </summary>
+        [XmlElement("all_service_id")]
+        public string AllServiceId { get; set; }
+
+        /// <summary>
         /// 平均接诊时间，单位：分钟
         /// </summary>
         [XmlElement("average_time")]
@@ -20,6 +26,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("data_version")]
         public string DataVersion { get; set; }
+
+        /// <summary>
+        /// 服务描述
+        /// </summary>
+        [XmlElement("description")]
+        public string Description { get; set; }
 
         /// <summary>
         /// 三方医生编码
@@ -86,6 +98,18 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("service_id")]
         public string ServiceId { get; set; }
+
+        /// <summary>
+        /// 服务名称
+        /// </summary>
+        [XmlElement("service_name")]
+        public string ServiceName { get; set; }
+
+        /// <summary>
+        /// SPU商品类型
+        /// </summary>
+        [XmlElement("spu_type")]
+        public string SpuType { get; set; }
 
         /// <summary>
         /// 问诊服务状态(ONLINE/OFFLINE)

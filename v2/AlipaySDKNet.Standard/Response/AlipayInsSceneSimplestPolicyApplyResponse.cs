@@ -9,6 +9,18 @@ namespace Aop.Api.Response
     public class AlipayInsSceneSimplestPolicyApplyResponse : AopResponse
     {
         /// <summary>
+        /// 保单失效时间
+        /// </summary>
+        [XmlElement("effect_end_time")]
+        public string EffectEndTime { get; set; }
+
+        /// <summary>
+        /// 保单生效时间
+        /// </summary>
+        [XmlElement("effect_start_time")]
+        public string EffectStartTime { get; set; }
+
+        /// <summary>
         /// 保单号
         /// </summary>
         [XmlElement("policy_no")]

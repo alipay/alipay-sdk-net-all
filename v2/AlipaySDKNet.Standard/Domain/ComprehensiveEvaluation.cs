@@ -11,7 +11,7 @@ namespace Aop.Api.Domain
     public class ComprehensiveEvaluation : AopObject
     {
         /// <summary>
-        /// null
+        /// 面试过程行为观察项汇总标签，逗号连接，取值来自检测明细（报告内容数据）
         /// </summary>
         [XmlArray("abnormal_tags")]
         [XmlArrayItem("string")]

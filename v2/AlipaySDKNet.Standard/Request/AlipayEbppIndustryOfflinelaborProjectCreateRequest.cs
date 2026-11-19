@@ -10,7 +10,7 @@ namespace Aop.Api.Request
     public class AlipayEbppIndustryOfflinelaborProjectCreateRequest : IAopRequest<AlipayEbppIndustryOfflinelaborProjectCreateResponse>
     {
         /// <summary>
-        /// 项目和岗位创建
+        /// 身份核验项目创建
         /// </summary>
         public string BizContent { get; set; }
 

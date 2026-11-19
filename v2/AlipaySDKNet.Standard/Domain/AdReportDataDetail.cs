@@ -246,6 +246,12 @@ namespace Aop.Api.Domain
         public string PrincipalAlipayAccount { get; set; }
 
         /// <summary>
+        /// 商家ID
+        /// </summary>
+        [XmlElement("principal_id")]
+        public string PrincipalId { get; set; }
+
+        /// <summary>
         /// 商家名称
         /// </summary>
         [XmlElement("principal_name")]

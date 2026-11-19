@@ -17,6 +17,12 @@ namespace Aop.Api.Response
         public string ItemId { get; set; }
 
         /// <summary>
+        /// 修改前商家侧商品ID，修改商家侧商品ID后，该字段记录旧值，只记录上一次的值。
+        /// </summary>
+        [XmlElement("old_out_item_id")]
+        public string OldOutItemId { get; set; }
+
+        /// <summary>
         /// 商家侧商品ID，要求 APPID 下全局唯一.
         /// </summary>
         [XmlElement("out_item_id")]

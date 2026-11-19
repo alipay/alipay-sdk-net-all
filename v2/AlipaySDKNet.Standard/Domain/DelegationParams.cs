@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class DelegationParams : AopObject
     {
         /// <summary>
+        /// 千问云机id
+        /// </summary>
+        [XmlElement("acpid")]
+        public string Acpid { get; set; }
+
+        /// <summary>
         /// 对AI付代买委托意图做描述
         /// </summary>
         [XmlElement("delegation_desc")]
@@ -52,6 +58,18 @@ namespace Aop.Api.Domain
         public string FirstDeductTime { get; set; }
 
         /// <summary>
+        /// 商品图片链接
+        /// </summary>
+        [XmlElement("goods_logo")]
+        public string GoodsLogo { get; set; }
+
+        /// <summary>
+        /// 商品名称
+        /// </summary>
+        [XmlElement("goods_name")]
+        public string GoodsName { get; set; }
+
+        /// <summary>
         /// 商品 SKU 信息
         /// </summary>
         [XmlElement("goods_sku_info")]
@@ -62,6 +80,30 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("max_total_amount")]
         public string MaxTotalAmount { get; set; }
+
+        /// <summary>
+        /// 商户名称
+        /// </summary>
+        [XmlElement("merchant_name")]
+        public string MerchantName { get; set; }
+
+        /// <summary>
+        /// 应用包名，用于查询对应应用名称
+        /// </summary>
+        [XmlElement("package_name")]
+        public string PackageName { get; set; }
+
+        /// <summary>
+        /// A付委托代码运营信息
+        /// </summary>
+        [XmlElement("pay_operation_info")]
+        public string PayOperationInfo { get; set; }
+
+        /// <summary>
+        /// 商品数量
+        /// </summary>
+        [XmlElement("quantity")]
+        public long Quantity { get; set; }
 
         /// <summary>
         /// AI委托授权单次限额，币种为人民币，金额为元

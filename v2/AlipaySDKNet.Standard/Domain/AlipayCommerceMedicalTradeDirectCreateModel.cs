@@ -34,6 +34,12 @@ namespace Aop.Api.Domain
         public string ChannelCode { get; set; }
 
         /// <summary>
+        /// 创单扩展字段
+        /// </summary>
+        [XmlElement("ext_info")]
+        public CreateOrderExtInfo ExtInfo { get; set; }
+
+        /// <summary>
         /// 发起创单时间
         /// </summary>
         [XmlElement("gmt_out_create")]

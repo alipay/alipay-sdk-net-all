@@ -21,6 +21,12 @@ namespace Aop.Api.Response
         public string AlipaySchema { get; set; }
 
         /// <summary>
+        /// 生效模式：IMMEDIATE_EFFECTIVE-立即生效；WAIT_USER_CONFIRM-待用户确认
+        /// </summary>
+        [XmlElement("effective_mode")]
+        public string EffectiveMode { get; set; }
+
+        /// <summary>
         /// 升级订阅时生成的支付请求单号
         /// </summary>
         [XmlElement("order_no")]

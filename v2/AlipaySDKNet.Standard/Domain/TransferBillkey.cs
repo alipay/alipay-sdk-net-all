@@ -20,5 +20,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("inst_id")]
         public string InstId { get; set; }
+
+        /// <summary>
+        /// 二级户号键
+        /// </summary>
+        [XmlElement("second_level_keys")]
+        public string SecondLevelKeys { get; set; }
     }
 }

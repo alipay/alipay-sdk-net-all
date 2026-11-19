@@ -11,6 +11,13 @@ namespace Aop.Api.Domain
     public class InboundContent : AopObject
     {
         /// <summary>
+        /// 企业的经营地址列表
+        /// </summary>
+        [XmlArray("business_address_list")]
+        [XmlArrayItem("string")]
+        public List<string> BusinessAddressList { get; set; }
+
+        /// <summary>
         /// 企业证件号，非企业信息入库时为空
         /// </summary>
         [XmlElement("company_cert_no")]
@@ -21,6 +28,13 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("company_name")]
         public string CompanyName { get; set; }
+
+        /// <summary>
+        /// 非企业类型入库时为空，企业的结构化联系方式列表，如果存在的话，脱敏姓名+电话号码配对展示
+        /// </summary>
+        [XmlArray("contact_detail_list")]
+        [XmlArrayItem("inbound_contact_detail")]
+        public List<InboundContactDetail> ContactDetailList { get; set; }
 
         /// <summary>
         /// 公开的联系方式，但是不一定是电话号码，可能是邮箱或者一段描述
@@ -83,6 +97,13 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("recommendation_rationale")]
         public string RecommendationRationale { get; set; }
+
+        /// <summary>
+        /// 企业的注册地址列表
+        /// </summary>
+        [XmlArray("registered_address_list")]
+        [XmlArrayItem("string")]
+        public List<string> RegisteredAddressList { get; set; }
 
         /// <summary>
         /// 与推荐的企业相似的企业

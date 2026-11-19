@@ -11,6 +11,12 @@ namespace Aop.Api.Domain
     public class AlipayCommerceMedicalDeviceDataSendModel : AopObject
     {
         /// <summary>
+        /// 阿福 OAuth 授权换码获取的用户标识，用于识别设备所属用户。
+        /// </summary>
+        [XmlElement("aq_user_id")]
+        public string AqUserId { get; set; }
+
+        /// <summary>
         /// null
         /// </summary>
         [XmlArray("details")]

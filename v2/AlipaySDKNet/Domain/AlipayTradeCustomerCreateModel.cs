@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class AlipayTradeCustomerCreateModel : AopObject
     {
         /// <summary>
+        /// 企业信息
+        /// </summary>
+        [XmlElement("corporation_info")]
+        public CorporationInfo CorporationInfo { get; set; }
+
+        /// <summary>
         /// 客户描述
         /// </summary>
         [XmlElement("description")]
@@ -38,5 +44,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("phone")]
         public string Phone { get; set; }
+
+        /// <summary>
+        /// 用户类型，PRIVATE-个人用户；CORPORATION-企业用户
+        /// </summary>
+        [XmlElement("type")]
+        public string Type { get; set; }
     }
 }

@@ -22,6 +22,12 @@ namespace Aop.Api.Domain
         public string AgreementStatus { get; set; }
 
         /// <summary>
+        /// 商户签约协议号：商户系统内"同一商户、同一用户、同一产品码、同一签约场景"下唯一的签约号。
+        /// </summary>
+        [XmlElement("external_agreement_no")]
+        public string ExternalAgreementNo { get; set; }
+
+        /// <summary>
         /// 协议签约场景码,商户和支付宝签约时确定
         /// </summary>
         [XmlElement("sign_scene")]

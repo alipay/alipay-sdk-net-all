@@ -34,6 +34,12 @@ namespace Aop.Api.Domain
         public string DelegationId { get; set; }
 
         /// <summary>
+        /// 用于传递商户下单的订单串，支持基于订单串进行预下单和支付推进
+        /// </summary>
+        [XmlElement("order_str")]
+        public string OrderStr { get; set; }
+
+        /// <summary>
         /// 传阶段号out_relation_id的值。  如果不传，则用交易号作为本次请求号，意味着是整笔订单支付。
         /// </summary>
         [XmlElement("out_request_no")]

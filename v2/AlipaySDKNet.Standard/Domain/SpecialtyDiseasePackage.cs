@@ -36,6 +36,12 @@ namespace Aop.Api.Domain
         public long OrderStatus { get; set; }
 
         /// <summary>
+        /// 包信息
+        /// </summary>
+        [XmlElement("pkg_info")]
+        public string PkgInfo { get; set; }
+
+        /// <summary>
         /// 服务包描述
         /// </summary>
         [XmlElement("service_package_desc")]

@@ -48,6 +48,12 @@ namespace Aop.Api.Domain
         public string ExternalAgreementNo { get; set; }
 
         /// <summary>
+        /// 风险参数
+        /// </summary>
+        [XmlElement("out_agent_risk_info")]
+        public OutAgentRiskInfo OutAgentRiskInfo { get; set; }
+
+        /// <summary>
         /// 个人签约产品码，商户和支付宝签约时确定，商户可咨询技术支持。
         /// </summary>
         [XmlElement("personal_product_code")]

@@ -16,7 +16,7 @@ namespace Aop.Api.Domain
         public string AlipayUserId { get; set; }
 
         /// <summary>
-        /// 直发花呗金场景：发放的花呗金数量，花呗金单位 个，1个花呗金等价于1分，飞猪场景可以传飞猪履约金额用于发奖定价
+        /// 直发花呗金场景：传入应返的金额，单位为分，123代表123分
         /// </summary>
         [XmlElement("amount")]
         public long Amount { get; set; }

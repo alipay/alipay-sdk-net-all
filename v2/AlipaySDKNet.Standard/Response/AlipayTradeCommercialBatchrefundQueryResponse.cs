@@ -48,6 +48,12 @@ namespace Aop.Api.Response
         public string RefundReason { get; set; }
 
         /// <summary>
+        /// 退款场景，商户可据此字段判断退款 来源并采取相应措施
+        /// </summary>
+        [XmlElement("refund_scene")]
+        public string RefundScene { get; set; }
+
+        /// <summary>
         /// 退款批次状态
         /// </summary>
         [XmlElement("status")]

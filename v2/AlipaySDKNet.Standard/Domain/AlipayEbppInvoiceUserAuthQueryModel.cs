@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string MobilePhone { get; set; }
 
         /// <summary>
+        /// 用于标记支付宝用户在应用下的唯一标识
+        /// </summary>
+        [XmlElement("open_id")]
+        public string OpenId { get; set; }
+
+        /// <summary>
         /// 用于查询授权的发票的预览链接
         /// </summary>
         [XmlElement("redirect_url")]
@@ -32,5 +38,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("user_email")]
         public string UserEmail { get; set; }
+
+        /// <summary>
+        /// 用户id
+        /// </summary>
+        [XmlElement("user_id")]
+        public string UserId { get; set; }
     }
 }

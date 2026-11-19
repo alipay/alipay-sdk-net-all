@@ -35,6 +35,12 @@ namespace Aop.Api.Domain
         public string EnterpriseId { get; set; }
 
         /// <summary>
+        /// 商户角色ID 商家维度查询过滤条件 必选条件： 商家维度调用时必传；与 ant_shop_id、enterprise_id互斥，混传返回参数错误
+        /// </summary>
+        [XmlElement("merchant_role_id")]
+        public string MerchantRoleId { get; set; }
+
+        /// <summary>
         /// 支付宝账单号
         /// </summary>
         [XmlElement("pay_no")]

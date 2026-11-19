@@ -28,5 +28,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("shop_info")]
         public LifeServiceShopInfo ShopInfo { get; set; }
+
+        /// <summary>
+        /// 预约的手艺人信息
+        /// </summary>
+        [XmlArray("technician_infos")]
+        [XmlArrayItem("life_service_booking_technician_info")]
+        public List<LifeServiceBookingTechnicianInfo> TechnicianInfos { get; set; }
     }
 }

@@ -27,6 +27,12 @@ namespace Aop.Api.Response
         public string RoomExpireTime { get; set; }
 
         /// <summary>
+        /// 面试入口面试短链
+        /// </summary>
+        [XmlElement("shorten_url")]
+        public string ShortenUrl { get; set; }
+
+        /// <summary>
         /// 候选人当前面试状态,用于识别可执行的后续操作
         /// </summary>
         [XmlElement("status")]

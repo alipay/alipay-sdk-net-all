@@ -9,6 +9,12 @@ namespace Aop.Api.Response
     public class AlipayTradeSaasOrderQueryResponse : AopResponse
     {
         /// <summary>
+        /// 业务场景，用于多业务同时接入SaaS支付时区分场景，商户可按需使用.
+        /// </summary>
+        [XmlElement("biz_scene")]
+        public string BizScene { get; set; }
+
+        /// <summary>
         /// 银行转账实际付款账号。仅在银行转账支付成功且渠道返回该信息时返回。
         /// </summary>
         [XmlElement("buyer_bank_account")]
@@ -37,6 +43,12 @@ namespace Aop.Api.Response
         /// </summary>
         [XmlElement("close_reason")]
         public string CloseReason { get; set; }
+
+        /// <summary>
+        /// 原入金机构打款备注，有值时原文返回，保留空白，不参与认款匹配。
+        /// </summary>
+        [XmlElement("inst_remark")]
+        public string InstRemark { get; set; }
 
         /// <summary>
         /// 商户订单备注。创建收款单时传入则原样返回。

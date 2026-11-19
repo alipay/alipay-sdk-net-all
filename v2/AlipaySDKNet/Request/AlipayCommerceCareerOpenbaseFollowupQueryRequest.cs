@@ -10,7 +10,7 @@ namespace Aop.Api.Request
     public class AlipayCommerceCareerOpenbaseFollowupQueryRequest : IAopRequest<AlipayCommerceCareerOpenbaseFollowupQueryResponse>
     {
         /// <summary>
-        /// 查询AI跟进任务
+        /// 商家通过任务单号查询 AI 跟进任务的当前状态、执行结果及计费分钟等信息，用于跟踪任务进度或补查通知结果。
         /// </summary>
         public string BizContent { get; set; }
 

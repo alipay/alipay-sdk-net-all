@@ -22,6 +22,12 @@ namespace Aop.Api.Domain
         public string PartnerOrgId { get; set; }
 
         /// <summary>
+        /// 保单号
+        /// </summary>
+        [XmlElement("policy_no")]
+        public string PolicyNo { get; set; }
+
+        /// <summary>
         /// 预下单
         /// </summary>
         [XmlElement("pre_order_id")]

@@ -1,3 +1,4 @@
+using FileItem = Aop.Api.Util.FileItem;
 using System;
 using System.Collections.Generic;
 using Aop.Api.Response;
@@ -11,9 +12,19 @@ namespace Aop.Api.Request
     public class DatadigitalFincloudGeneralsaasOcrLlmDetectRequest : IAopUploadRequest<DatadigitalFincloudGeneralsaasOcrLlmDetectResponse>
     {
         /// <summary>
+        /// 指定需要提取的字段名称，类型为字符串数组，字段名可自定义，与 ocr_type 互不约束。传入非空数组时按指定字段结构化抽取；不传或传空数组时，按材料类型默认字段或通用模式抽取。
+        /// </summary>
+        public List<string> ExtractFields { get; set; }
+
+        /// <summary>
         /// 二进制流图片，大小限制1M
         /// </summary>
         public FileItem FileContent { get; set; }
+
+        /// <summary>
+        /// 待识别图片的材料类型。传入枚举编码时按对应材料默认字段抽取；不传或传 OTHER 时使用通用识别模式。可通过 extract_fields 指定需要提取的字段。
+        /// </summary>
+        public string OcrType { get; set; }
 
         /// <summary>
         /// 客户业务单据号，请保证幂等性。
@@ -110,6 +121,8 @@ namespace Aop.Api.Request
         public IDictionary<string, string> GetParameters()
         {
             AopDictionary parameters = new AopDictionary();
+            parameters.Add("extract_fields", this.ExtractFields);
+            parameters.Add("ocr_type", this.OcrType);
             parameters.Add("outer_order_no", this.OuterOrderNo);
             parameters.Add("prompt", this.Prompt);
             if(udfParams != null) 

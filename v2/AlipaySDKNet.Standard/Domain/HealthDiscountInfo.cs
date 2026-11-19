@@ -10,7 +10,7 @@ namespace Aop.Api.Domain
     public class HealthDiscountInfo : AopObject
     {
         /// <summary>
-        /// 营销折扣
+        /// 营销折扣，例如：8，相当于 8 折
         /// </summary>
         [XmlElement("discount")]
         public string Discount { get; set; }

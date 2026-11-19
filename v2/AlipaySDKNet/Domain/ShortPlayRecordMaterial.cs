@@ -55,6 +55,12 @@ namespace Aop.Api.Domain
         public string CopyrightHolder { get; set; }
 
         /// <summary>
+        /// 成本分布图片资料aftsid
+        /// </summary>
+        [XmlElement("cost_distribution")]
+        public string CostDistribution { get; set; }
+
+        /// <summary>
         /// 导演列表。
         /// </summary>
         [XmlArray("director")]
@@ -66,6 +72,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("first_broadcast")]
         public bool FirstBroadcast { get; set; }
+
+        /// <summary>
+        /// 发行机构。短剧分类为一类/二类时必填
+        /// </summary>
+        [XmlElement("issue_org")]
+        public string IssueOrg { get; set; }
 
         /// <summary>
         /// 主要演员片酬占总片酬比例（取值范围 0~1）
@@ -105,7 +117,13 @@ namespace Aop.Api.Domain
         public long SeqsCount { get; set; }
 
         /// <summary>
-        /// 短剧简介，最少 200 个字
+        /// 短剧分类。0：一类；1：二类；2：三类
+        /// </summary>
+        [XmlElement("short_play_category")]
+        public string ShortPlayCategory { get; set; }
+
+        /// <summary>
+        /// 短剧简介，最少 120 个字
         /// </summary>
         [XmlElement("summary")]
         public string Summary { get; set; }

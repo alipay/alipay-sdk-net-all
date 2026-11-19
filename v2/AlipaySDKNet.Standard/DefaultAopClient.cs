@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using Aop.Api.Parser;
 using Aop.Api.Util;
@@ -31,7 +31,7 @@ namespace Aop.Api
         /// <summary>
         /// 当前SDK版本号，SDK打包发布时会自动修改该值
         /// </summary>
-        public const string SDK_VERSION = "alipay-sdk-net-4.9.1424.ALL";
+        public const string SDK_VERSION = "alipay-sdk-net-4.9.1476.ALL";
 
         private CertEnvironment certEnvironment;
 

@@ -11,13 +11,13 @@ namespace Aop.Api.Domain
     public class OrderBizInfo : AopObject
     {
         /// <summary>
-        /// 订单优惠后金额
+        /// 订单优惠后金额，单位：元
         /// </summary>
         [XmlElement("amount_discount")]
         public string AmountDiscount { get; set; }
 
         /// <summary>
-        /// 订单原始价格
+        /// 订单原始价格，单位：元
         /// </summary>
         [XmlElement("amount_original")]
         public string AmountOriginal { get; set; }

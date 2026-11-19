@@ -120,6 +120,13 @@ namespace Aop.Api.Domain
         public InsTransportItineraryDTO Itineraries { get; set; }
 
         /// <summary>
+        /// 行程列表(原有的itineraries字段,openapi定义的是object类型,当前openapi会对类型进行强校验,新增接口无法通过，因此新增list类型字段)
+        /// </summary>
+        [XmlArray("itinerary_list")]
+        [XmlArrayItem("ins_transport_itinerary_d_t_o")]
+        public List<InsTransportItineraryDTO> ItineraryList { get; set; }
+
+        /// <summary>
         /// 出租人
         /// </summary>
         [XmlElement("leaser")]

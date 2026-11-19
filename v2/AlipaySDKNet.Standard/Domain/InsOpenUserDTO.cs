@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string Address { get; set; }
 
         /// <summary>
+        /// 银行名称
+        /// </summary>
+        [XmlElement("bank_name")]
+        public string BankName { get; set; }
+
+        /// <summary>
         /// 证件名称
         /// </summary>
         [XmlElement("id_card_name")]
@@ -62,5 +68,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("user_type")]
         public string UserType { get; set; }
+
+        /// <summary>
+        /// 收款账户类型
+        /// </summary>
+        [XmlElement("withdraw_account_type")]
+        public string WithdrawAccountType { get; set; }
     }
 }

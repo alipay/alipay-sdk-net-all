@@ -70,7 +70,7 @@ namespace Aop.Api.Domain
         public Money TransferFromAmount { get; set; }
 
         /// <summary>
-        /// HK
+        /// 汇款地区二位码HK
         /// </summary>
         [XmlElement("transfer_from_region")]
         public string TransferFromRegion { get; set; }

@@ -58,6 +58,18 @@ namespace Aop.Api.Domain
         public string InstId { get; set; }
 
         /// <summary>
+        /// 已开票金额
+        /// </summary>
+        [XmlElement("invoiced_amt")]
+        public MultiCurrencyMoneyOpenApi InvoicedAmt { get; set; }
+
+        /// <summary>
+        /// 开票中金额
+        /// </summary>
+        [XmlElement("invoicing_amt")]
+        public MultiCurrencyMoneyOpenApi InvoicingAmt { get; set; }
+
+        /// <summary>
         /// 收款方pid
         /// </summary>
         [XmlElement("payee_ip_role_id")]
@@ -98,5 +110,59 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("source")]
         public string Source { get; set; }
+
+        /// <summary>
+        /// 汇总维度1
+        /// </summary>
+        [XmlElement("summary_dmsn_1")]
+        public string SummaryDmsn1 { get; set; }
+
+        /// <summary>
+        /// 汇总维度2
+        /// </summary>
+        [XmlElement("summary_dmsn_2")]
+        public string SummaryDmsn2 { get; set; }
+
+        /// <summary>
+        /// 汇总维度3
+        /// </summary>
+        [XmlElement("summary_dmsn_3")]
+        public string SummaryDmsn3 { get; set; }
+
+        /// <summary>
+        /// 汇总维度4
+        /// </summary>
+        [XmlElement("summary_dmsn_4")]
+        public string SummaryDmsn4 { get; set; }
+
+        /// <summary>
+        /// 汇总维度5
+        /// </summary>
+        [XmlElement("summary_dmsn_5")]
+        public string SummaryDmsn5 { get; set; }
+
+        /// <summary>
+        /// 汇总维度6
+        /// </summary>
+        [XmlElement("summary_dmsn_6")]
+        public string SummaryDmsn6 { get; set; }
+
+        /// <summary>
+        /// 汇总维度7
+        /// </summary>
+        [XmlElement("summary_dmsn_7")]
+        public string SummaryDmsn7 { get; set; }
+
+        /// <summary>
+        /// 税率：0.06000000
+        /// </summary>
+        [XmlElement("tax_rate")]
+        public string TaxRate { get; set; }
+
+        /// <summary>
+        /// 未回票金额
+        /// </summary>
+        [XmlElement("un_invoice_amt")]
+        public MultiCurrencyMoneyOpenApi UnInvoiceAmt { get; set; }
     }
 }

@@ -64,6 +64,12 @@ namespace Aop.Api.Domain
         public string OutBillUrl { get; set; }
 
         /// <summary>
+        /// 预缴开关，只有物业缴费开通预缴服务才需传入该字段。不需要开通或其他服务无需传入该字段。
+        /// </summary>
+        [XmlElement("prepay_enabled")]
+        public bool PrepayEnabled { get; set; }
+
+        /// <summary>
         /// 物业公司的短名,在创建物业公司时生成
         /// </summary>
         [XmlElement("property_short_name")]

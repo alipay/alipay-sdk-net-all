@@ -34,13 +34,19 @@ namespace Aop.Api.Domain
         public string OccurredAt { get; set; }
 
         /// <summary>
+        /// ai电话语音转文本内容
+        /// </summary>
+        [XmlElement("record_text")]
+        public string RecordText { get; set; }
+
+        /// <summary>
         /// 录音下载地址；已接通且媒体就绪时返回短时效签名地址，否则返回 null。地址过期后可重新调用本接口获取。
         /// </summary>
         [XmlElement("record_url")]
         public string RecordUrl { get; set; }
 
         /// <summary>
-        /// 本次通话的结果结构；没有结果时返回空对象。
+        /// 本次通话的结果结构；没有结果时返回空对象。返回值字段以业务线下对齐为准 示例值: {   "summary": "外呼未接通（NO_ANSWER），按重拨策略安排下次呼叫。",   "resultValue": "联系不上",   "connectStatus": "NO_ANSWER",   "endReason": "CALL_RETRY_SCHEDULED",   "status": "SCHEDULED" }
         /// </summary>
         [XmlElement("result_params")]
         public FollowupExecutionResultParams ResultParams { get; set; }

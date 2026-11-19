@@ -1,5 +1,6 @@
 using System;
 using System.Xml.Serialization;
+using System.Collections.Generic;
 
 namespace Aop.Api.Domain
 {
@@ -9,6 +10,13 @@ namespace Aop.Api.Domain
     [Serializable]
     public class AlipayCommerceEducateVerifyConsultModel : AopObject
     {
+        /// <summary>
+        /// 重定向链接列表
+        /// </summary>
+        [XmlArray("redirect_urls")]
+        [XmlArrayItem("redirect_urls")]
+        public List<RedirectUrls> RedirectUrls { get; set; }
+
         /// <summary>
         /// 用于传递此次验证的基本信息
         /// </summary>

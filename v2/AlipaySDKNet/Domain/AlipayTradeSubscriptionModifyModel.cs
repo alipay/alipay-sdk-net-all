@@ -17,6 +17,12 @@ namespace Aop.Api.Domain
         public bool CancelAtPeriodEnd { get; set; }
 
         /// <summary>
+        /// CHECK_OUT_PAGE代表聚合收银模式，默认可不传
+        /// </summary>
+        [XmlElement("cashier_mode")]
+        public string CashierMode { get; set; }
+
+        /// <summary>
         /// 更新描述，若无特殊需求，无需使用该字段
         /// </summary>
         [XmlElement("description")]
@@ -72,7 +78,7 @@ namespace Aop.Api.Domain
         public long RefundAmount { get; set; }
 
         /// <summary>
-        /// 订单标题，若无特殊需求，无需使用该字段，默认使用商品名称
+        /// 订单标题，请规范命名，避免文字、数字长度冗余。用户签约页中，对客展示字段为商品名称。
         /// </summary>
         [XmlElement("subscribe_title")]
         public string SubscribeTitle { get; set; }

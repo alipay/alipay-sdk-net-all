@@ -100,6 +100,12 @@ namespace Aop.Api.Domain
         public string OriginPrice { get; set; }
 
         /// <summary>
+        /// 其他第三方补贴（元），如银行补贴
+        /// </summary>
+        [XmlElement("other_third_party_subsidy")]
+        public string OtherThirdPartySubsidy { get; set; }
+
+        /// <summary>
         /// 表示平台出资补贴金额。单位：元
         /// </summary>
         [XmlElement("platform_discount")]
@@ -110,6 +116,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("real_pay")]
         public string RealPay { get; set; }
+
+        /// <summary>
+        /// 商家收款方式，目前只有总部统一收款和分店收款
+        /// </summary>
+        [XmlElement("receive_mode")]
+        public string ReceiveMode { get; set; }
 
         /// <summary>
         /// 券商品售价，单位：元
@@ -218,5 +230,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("verify_time")]
         public string VerifyTime { get; set; }
+
+        /// <summary>
+        /// 提现成功时间
+        /// </summary>
+        [XmlElement("withdraw_success_time")]
+        public string WithdrawSuccessTime { get; set; }
     }
 }

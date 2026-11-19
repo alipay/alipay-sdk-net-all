@@ -48,6 +48,12 @@ namespace Aop.Api.Domain
         public string OutClerkId { get; set; }
 
         /// <summary>
+        /// 服务商提供的页面跳转地址，选填，用于营业员后续页面跳转。
+        /// </summary>
+        [XmlElement("service_provider_url")]
+        public string ServiceProviderUrl { get; set; }
+
+        /// <summary>
         /// 企业（商户）税号
         /// </summary>
         [XmlElement("tax_no")]

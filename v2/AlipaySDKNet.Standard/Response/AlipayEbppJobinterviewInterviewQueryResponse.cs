@@ -118,6 +118,12 @@ namespace Aop.Api.Response
         public long Score { get; set; }
 
         /// <summary>
+        /// 社会风险明细
+        /// </summary>
+        [XmlElement("social_risk_info")]
+        public SocialRiskInfo SocialRiskInfo { get; set; }
+
+        /// <summary>
         /// 面试状态（对外 6 态：REGISTERED/OPENED/IN_PROGRESS/SUBMITTED/SCORING/FINISHED/CANCELED/NOT_CREATED）
         /// </summary>
         [XmlElement("status")]

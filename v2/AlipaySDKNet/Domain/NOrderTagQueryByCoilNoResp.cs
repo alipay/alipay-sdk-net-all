@@ -32,5 +32,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("qr_code_url")]
         public string QrCodeUrl { get; set; }
+
+        /// <summary>
+        /// 绑定链接
+        /// </summary>
+        [XmlElement("route_url")]
+        public string RouteUrl { get; set; }
     }
 }

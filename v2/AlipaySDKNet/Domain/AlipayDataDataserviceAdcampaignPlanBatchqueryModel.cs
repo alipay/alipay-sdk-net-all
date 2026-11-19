@@ -42,6 +42,18 @@ namespace Aop.Api.Domain
         public string MarketTargetCode { get; set; }
 
         /// <summary>
+        /// 修改结束时间，用于通过修改时间筛选
+        /// </summary>
+        [XmlElement("modify_end_time")]
+        public string ModifyEndTime { get; set; }
+
+        /// <summary>
+        /// 修改开始时间，用于通过修改时间筛选
+        /// </summary>
+        [XmlElement("modify_start_time")]
+        public string ModifyStartTime { get; set; }
+
+        /// <summary>
         /// 每页数量[1,100]闭区间单页最大值限制
         /// </summary>
         [XmlElement("page_size")]

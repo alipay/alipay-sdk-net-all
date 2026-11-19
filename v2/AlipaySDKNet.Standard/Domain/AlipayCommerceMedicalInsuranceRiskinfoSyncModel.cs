@@ -17,6 +17,24 @@ namespace Aop.Api.Domain
         public string CompanyType { get; set; }
 
         /// <summary>
+        /// YYYY-MM-DD HH:MM:SS
+        /// </summary>
+        [XmlElement("effect_end_time")]
+        public string EffectEndTime { get; set; }
+
+        /// <summary>
+        /// YYYY-MM-DD HH:MM:SS
+        /// </summary>
+        [XmlElement("effect_start_time")]
+        public string EffectStartTime { get; set; }
+
+        /// <summary>
+        /// YYYY-MM-DD HH:MM:SS；通常为保单犹豫期到期时间。不能晚于最早的权益生效时间。
+        /// </summary>
+        [XmlElement("equity_settle_start_time")]
+        public string EquitySettleStartTime { get; set; }
+
+        /// <summary>
         /// 原权益流水号
         /// </summary>
         [XmlElement("old_serial_no")]
@@ -39,6 +57,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("parent_status")]
         public string ParentStatus { get; set; }
+
+        /// <summary>
+        /// 支付时间（保单下单时间）
+        /// </summary>
+        [XmlElement("pay_time")]
+        public string PayTime { get; set; }
 
         /// <summary>
         /// 产品编号

@@ -11,6 +11,12 @@ namespace Aop.Api.Domain
     public class MerchantCardTemplate : AopObject
     {
         /// <summary>
+        /// 续充后是否自动延长有效期
+        /// </summary>
+        [XmlElement("auto_extend")]
+        public bool AutoExtend { get; set; }
+
+        /// <summary>
         /// 不传时默认卡商品类型
         /// </summary>
         [XmlElement("ax_item_type")]
@@ -157,6 +163,12 @@ namespace Aop.Api.Domain
         public string ItemVersion { get; set; }
 
         /// <summary>
+        /// 续充后卡余额上限，单位分。卡续充后总的卡余额上限不能超过该值。
+        /// </summary>
+        [XmlElement("max_recharge_balance")]
+        public long MaxRechargeBalance { get; set; }
+
+        /// <summary>
         /// 金额卡的必要参数。其他卡类型无需传入
         /// </summary>
         [XmlElement("money_card_info")]
@@ -193,6 +205,13 @@ namespace Aop.Api.Domain
         public string OutCardId { get; set; }
 
         /// <summary>
+        /// 续充档位。设置不同的续充档位，最多5个。
+        /// </summary>
+        [XmlArray("recharge_options")]
+        [XmlArrayItem("merchant_card_recharge_option")]
+        public List<MerchantCardRechargeOption> RechargeOptions { get; set; }
+
+        /// <summary>
         /// 驳回原因
         /// </summary>
         [XmlArray("reject_reasons")]
@@ -217,6 +236,12 @@ namespace Aop.Api.Domain
         [XmlArray("sku_list")]
         [XmlArrayItem("item_sku")]
         public List<ItemSku> SkuList { get; set; }
+
+        /// <summary>
+        /// 是否支持续充功能。
+        /// </summary>
+        [XmlElement("support_recharge")]
+        public bool SupportRecharge { get; set; }
 
         /// <summary>
         /// 是否支持用户主动退卡

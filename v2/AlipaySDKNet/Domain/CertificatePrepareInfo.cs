@@ -1,5 +1,6 @@
 using System;
 using System.Xml.Serialization;
+using System.Collections.Generic;
 
 namespace Aop.Api.Domain
 {
@@ -22,6 +23,13 @@ namespace Aop.Api.Domain
         public string CertificateId { get; set; }
 
         /// <summary>
+        /// 抵扣来源明细
+        /// </summary>
+        [XmlArray("deduction_info_list")]
+        [XmlArrayItem("deduction_info_list")]
+        public List<DeductionInfoList> DeductionInfoList { get; set; }
+
+        /// <summary>
         /// 加密券码，核销接口使用
         /// </summary>
         [XmlElement("encrypted_code")]
@@ -32,6 +40,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("order_id")]
         public string OrderId { get; set; }
+
+        /// <summary>
+        /// 买单金额摘要 根据 pay_bill_info 是否为空判断是否为买单场景。
+        /// </summary>
+        [XmlElement("pay_bill_info")]
+        public PayBillInfo PayBillInfo { get; set; }
 
         /// <summary>
         /// 商品信息

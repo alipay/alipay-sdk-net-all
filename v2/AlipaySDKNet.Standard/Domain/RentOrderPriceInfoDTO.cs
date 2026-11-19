@@ -38,5 +38,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("order_price")]
         public string OrderPrice { get; set; }
+
+        /// <summary>
+        /// 新车置办费，仅汽车订阅使用。单位：元，精确到小数点后两位。
+        /// </summary>
+        [XmlElement("vehicle_setup_price")]
+        public string VehicleSetupPrice { get; set; }
     }
 }

@@ -118,6 +118,12 @@ namespace Aop.Api.Domain
         public string WeatherCode { get; set; }
 
         /// <summary>
+        /// 天气现象数值码，返回天气现象对应的数值枚举。0表示晴，61表示小雨，完整取值及含义见枚举值。
+        /// </summary>
+        [XmlElement("weather_type_code")]
+        public string WeatherTypeCode { get; set; }
+
+        /// <summary>
         /// 100 米高度风向，表示距地面 100 米高度处的风向，通常以角度表示，单位：°。
         /// </summary>
         [XmlElement("wind_direction_100_m")]
@@ -136,7 +142,7 @@ namespace Aop.Api.Domain
         public string WindDirection200M { get; set; }
 
         /// <summary>
-        /// 10米高度阵风风速，表示地面以上10米处短时间内出现的最大风速。
+        /// 10米高度阵风风速，表示地面以上10米处短时间内出现的最大风速，单位：m/s
         /// </summary>
         [XmlElement("wind_gusts_10_m")]
         public string WindGusts10M { get; set; }

@@ -22,7 +22,7 @@ namespace Aop.Api.Domain
         public string AppointmentTime { get; set; }
 
         /// <summary>
-        /// 账单金额（已核销时必填）
+        /// 账单金额（已核销时必填）。单位：元
         /// </summary>
         [XmlElement("bill_amount")]
         public string BillAmount { get; set; }

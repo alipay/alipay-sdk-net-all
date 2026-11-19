@@ -29,6 +29,12 @@ namespace Aop.Api.Domain
         public string OutReqNo { get; set; }
 
         /// <summary>
+        /// 支付渠道，与tradeNo配套使用，pay_channel为ALIPAY时，trade_no才是支付宝交易号
+        /// </summary>
+        [XmlElement("pay_channel")]
+        public string PayChannel { get; set; }
+
+        /// <summary>
         /// 交易状态
         /// </summary>
         [XmlElement("pay_status")]

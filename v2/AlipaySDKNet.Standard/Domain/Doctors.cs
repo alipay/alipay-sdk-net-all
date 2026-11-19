@@ -22,6 +22,12 @@ namespace Aop.Api.Domain
         public string Department { get; set; }
 
         /// <summary>
+        /// 职称
+        /// </summary>
+        [XmlElement("doctor_title")]
+        public string DoctorTitle { get; set; }
+
+        /// <summary>
         /// 医生用户名
         /// </summary>
         [XmlElement("doctor_user_name")]
@@ -52,7 +58,7 @@ namespace Aop.Api.Domain
         public string PhoneReplyTime { get; set; }
 
         /// <summary>
-        /// 职称
+        /// 专业性
         /// </summary>
         [XmlElement("professional")]
         public string Professional { get; set; }

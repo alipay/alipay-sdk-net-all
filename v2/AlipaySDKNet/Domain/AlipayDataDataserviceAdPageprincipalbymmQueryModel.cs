@@ -1,5 +1,6 @@
 using System;
 using System.Xml.Serialization;
+using System.Collections.Generic;
 
 namespace Aop.Api.Domain
 {
@@ -38,6 +39,13 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("page_size")]
         public long PageSize { get; set; }
+
+        /// <summary>
+        /// 账户id列表，用于精确匹配
+        /// </summary>
+        [XmlArray("principal_id_list")]
+        [XmlArrayItem("number")]
+        public List<long> PrincipalIdList { get; set; }
 
         /// <summary>
         /// 商家标志,唯一值,在广告投放平台商家详情获取。

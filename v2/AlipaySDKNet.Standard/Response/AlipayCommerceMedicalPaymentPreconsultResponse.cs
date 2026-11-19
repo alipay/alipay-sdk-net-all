@@ -15,7 +15,7 @@ namespace Aop.Api.Response
         public string ActiveUrl { get; set; }
 
         /// <summary>
-        /// 建议的推进策略；商家可参考建议推进业务动作
+        /// 建议的推进策略；引导用户激活医保卡
         /// </summary>
         [XmlElement("suggestion")]
         public string Suggestion { get; set; }

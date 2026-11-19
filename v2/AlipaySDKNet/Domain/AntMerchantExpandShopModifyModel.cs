@@ -24,6 +24,12 @@ namespace Aop.Api.Domain
         public string BrandId { get; set; }
 
         /// <summary>
+        /// 品牌中心id
+        /// </summary>
+        [XmlElement("brand_no")]
+        public string BrandNo { get; set; }
+
+        /// <summary>
         /// 经营地址。若填写本对象，其中省、市、区、地址必填，其余选填。无需更新本信息项时请整体留空，如有填写将整体覆盖本信息项
         /// </summary>
         [XmlElement("business_address")]

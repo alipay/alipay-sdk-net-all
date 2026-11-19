@@ -17,7 +17,7 @@ namespace Aop.Api.Domain
         public string AiComment { get; set; }
 
         /// <summary>
-        /// null
+        /// 关联考察维度
         /// </summary>
         [XmlArray("competency_dimensions")]
         [XmlArrayItem("string")]
@@ -36,14 +36,14 @@ namespace Aop.Api.Domain
         public string EliminationRuleResult { get; set; }
 
         /// <summary>
-        /// null
+        /// 追问列表
         /// </summary>
         [XmlArray("follow_questions")]
         [XmlArrayItem("follow_questions")]
         public List<FollowQuestions> FollowQuestions { get; set; }
 
         /// <summary>
-        /// null
+        /// 选项列表
         /// </summary>
         [XmlArray("options")]
         [XmlArrayItem("options")]

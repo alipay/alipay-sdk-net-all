@@ -84,6 +84,12 @@ namespace Aop.Api.Domain
         public NfcPointRefreshShowText ShowText { get; set; }
 
         /// <summary>
+        /// 为小程序缓存过期时间，单位秒
+        /// </summary>
+        [XmlElement("timeout_cache")]
+        public long TimeoutCache { get; set; }
+
+        /// <summary>
         /// null
         /// </summary>
         [XmlArray("voice_resources")]

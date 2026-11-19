@@ -1,3 +1,4 @@
+using FileItem = Aop.Api.Util.FileItem;
 using System;
 using System.Collections.Generic;
 using Aop.Api.Response;

@@ -22,6 +22,12 @@ namespace Aop.Api.Domain
         public string MiddleSmartText { get; set; }
 
         /// <summary>
+        /// 气泡的展示文案
+        /// </summary>
+        [XmlElement("prompt_text")]
+        public string PromptText { get; set; }
+
+        /// <summary>
         /// 顶部标题文案
         /// </summary>
         [XmlElement("title_text")]

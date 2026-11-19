@@ -29,6 +29,13 @@ namespace Aop.Api.Domain
         public string Code { get; set; }
 
         /// <summary>
+        /// 抵扣来源明细
+        /// </summary>
+        [XmlArray("deduction_info_list")]
+        [XmlArrayItem("deduction_info_list")]
+        public List<DeductionInfoList> DeductionInfoList { get; set; }
+
+        /// <summary>
         /// 核销准备返回的支付宝平台加密券码
         /// </summary>
         [XmlElement("encrypted_code")]
@@ -51,6 +58,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("out_order_id")]
         public string OutOrderId { get; set; }
+
+        /// <summary>
+        /// 买单金额摘要
+        /// </summary>
+        [XmlElement("pay_bill_info")]
+        public PayBillInfo PayBillInfo { get; set; }
 
         /// <summary>
         /// 核销结果枚举

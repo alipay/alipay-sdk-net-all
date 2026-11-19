@@ -28,5 +28,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("patient_id")]
         public string PatientId { get; set; }
+
+        /// <summary>
+        /// 样本编码， 样本编码和商品信息二选一必填
+        /// </summary>
+        [XmlElement("sample_code")]
+        public string SampleCode { get; set; }
     }
 }

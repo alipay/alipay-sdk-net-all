@@ -22,13 +22,19 @@ namespace Aop.Api.Domain
         public long Height { get; set; }
 
         /// <summary>
+        /// 素材名称
+        /// </summary>
+        [XmlElement("material_name")]
+        public string MaterialName { get; set; }
+
+        /// <summary>
         /// 素材类型，1图片2视频
         /// </summary>
         [XmlElement("material_type")]
         public long MaterialType { get; set; }
 
         /// <summary>
-        /// 素材值
+        /// 素材值，图片/视频类型时，为图片/视频链接
         /// </summary>
         [XmlElement("material_value")]
         public string MaterialValue { get; set; }

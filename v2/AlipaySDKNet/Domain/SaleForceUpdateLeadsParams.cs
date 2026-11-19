@@ -277,6 +277,18 @@ namespace Aop.Api.Domain
         public string ProductFamily { get; set; }
 
         /// <summary>
+        /// 商机关闭理由说明
+        /// </summary>
+        [XmlElement("project_close_comment")]
+        public string ProjectCloseComment { get; set; }
+
+        /// <summary>
+        /// 商机关闭原因
+        /// </summary>
+        [XmlElement("project_close_reason")]
+        public string ProjectCloseReason { get; set; }
+
+        /// <summary>
         /// 商机项目名称
         /// </summary>
         [XmlElement("project_name")]

@@ -11,6 +11,12 @@ namespace Aop.Api.Domain
     public class AlipayTradeSubscriptionCreateModel : AopObject
     {
         /// <summary>
+        /// CHECK_OUT_PAGE代表聚合收银模式，默认可不传
+        /// </summary>
+        [XmlElement("cashier_mode")]
+        public string CashierMode { get; set; }
+
+        /// <summary>
         /// 客户id，客户创建接口（alipay.trade.customer.create）返回的客户id
         /// </summary>
         [XmlElement("customer_id")]
@@ -23,7 +29,7 @@ namespace Aop.Api.Domain
         public string DeductType { get; set; }
 
         /// <summary>
-        /// 订阅生效的类型，枚举值：IMMEDIATE_EFFECTIVE（默认）。传入 SCHEDULED_EFFECTIVE 时表示「订阅预约生效模式」
+        /// 订阅生效的类型，默认为IMMEDIATE_EFFECTIVE。
         /// </summary>
         [XmlElement("effective_type")]
         public string EffectiveType { get; set; }
@@ -33,6 +39,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("extend_params")]
         public string ExtendParams { get; set; }
+
+        /// <summary>
+        /// 【仅对部分商户开放】首周期天数
+        /// </summary>
+        [XmlElement("first_period_days")]
+        public long FirstPeriodDays { get; set; }
 
         /// <summary>
         /// 宽限期天数：试用期天数设置为非负整数
@@ -60,13 +72,13 @@ namespace Aop.Api.Domain
         public long PayAmount { get; set; }
 
         /// <summary>
-        /// 若为「单笔升级连续订阅」，必填。周期订阅正式生效的时间，格式 yyyy-MM-dd。 月维度下，订阅到期时间，统一按照23:59:59进行默认处理。
+        /// 【仅对部分商户开放】 若为「单笔升级连续订阅」，必填。 参数格式为： YYYY-MM-DD 周期订阅正式生效的时间。 月维度下，订阅到期时间，统一按照23:59:59进行默认处理。
         /// </summary>
         [XmlElement("scheduled_effective_time")]
         public string ScheduledEffectiveTime { get; set; }
 
         /// <summary>
-        /// 订单标题，若无特殊需求，无需使用该字段，默认使用商品名称
+        /// 订单标题，请规范命名，避免文字、数字长度冗余。用户签约页中，对客展示字段为商品名称。
         /// </summary>
         [XmlElement("subscribe_title")]
         public string SubscribeTitle { get; set; }

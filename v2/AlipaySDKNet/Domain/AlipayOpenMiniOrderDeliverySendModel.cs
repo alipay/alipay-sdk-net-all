@@ -52,5 +52,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("user_id")]
         public string UserId { get; set; }
+
+        /// <summary>
+        /// 虚拟履约信息
+        /// </summary>
+        [XmlElement("virtual_info")]
+        public VirtualInfoDTO VirtualInfo { get; set; }
     }
 }

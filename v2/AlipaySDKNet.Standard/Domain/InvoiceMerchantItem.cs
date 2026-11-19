@@ -76,6 +76,12 @@ namespace Aop.Api.Domain
         public string ItemUnitAmountWithoutTax { get; set; }
 
         /// <summary>
+        /// 成品油要素
+        /// </summary>
+        [XmlElement("refined_oil_gas_station")]
+        public InvoiceRefinedOilGasStationInfo RefinedOilGasStation { get; set; }
+
+        /// <summary>
         /// 关联蓝票明细行序号，红冲时使用原始发票对应的明细行序号
         /// </summary>
         [XmlElement("related_blue_serial_no")]

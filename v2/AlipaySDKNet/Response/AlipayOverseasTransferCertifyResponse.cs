@@ -9,6 +9,12 @@ namespace Aop.Api.Response
     public class AlipayOverseasTransferCertifyResponse : AopResponse
     {
         /// <summary>
+        /// true代表有可用收款方式 false代表无可用收款方式
+        /// </summary>
+        [XmlElement("has_collection_method")]
+        public string HasCollectionMethod { get; set; }
+
+        /// <summary>
         /// 是否有默认卡
         /// </summary>
         [XmlElement("has_default_card")]

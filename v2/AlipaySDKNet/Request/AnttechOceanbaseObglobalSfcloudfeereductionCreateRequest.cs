@@ -10,7 +10,7 @@ namespace Aop.Api.Request
     public class AnttechOceanbaseObglobalSfcloudfeereductionCreateRequest : IAopRequest<AnttechOceanbaseObglobalSfcloudfeereductionCreateResponse>
     {
         /// <summary>
-        /// saleforce券申请提交
+        /// 提交Salesforce云服务费用减免券申请并发起审批；可指定实例抵扣范围，相同sales_force_id按既有规则幂等处理。
         /// </summary>
         public string BizContent { get; set; }
 

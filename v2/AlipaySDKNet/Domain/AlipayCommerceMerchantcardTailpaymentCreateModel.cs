@@ -23,6 +23,12 @@ namespace Aop.Api.Domain
         public string MainOrderId { get; set; }
 
         /// <summary>
+        /// 尾款的yuan's单类型 LF：表示main_order_id字段需要传入商户在安心生活的订单id MERCHANT：表示main_order_id是商户自己的订单id
+        /// </summary>
+        [XmlElement("main_order_type")]
+        public string MainOrderType { get; set; }
+
+        /// <summary>
         /// 外部订单号
         /// </summary>
         [XmlElement("out_order_id")]
@@ -48,9 +54,21 @@ namespace Aop.Api.Domain
         public List<LifeServiceTailPaymentServiceProgram> ServicePrograms { get; set; }
 
         /// <summary>
+        /// 当尾款核销后需要结算到指定门店的时候，传入该值；不传默认按照商户pid结算
+        /// </summary>
+        [XmlElement("settle_shop_id")]
+        public string SettleShopId { get; set; }
+
+        /// <summary>
         /// 单位：元
         /// </summary>
         [XmlElement("tail_payment_order_price_yuan")]
         public string TailPaymentOrderPriceYuan { get; set; }
+
+        /// <summary>
+        /// 当main_order_type=MERCHANT的时候必传，传入的值必须是已经开通的类目的三级类目节点code
+        /// </summary>
+        [XmlElement("third_category_code")]
+        public string ThirdCategoryCode { get; set; }
     }
 }

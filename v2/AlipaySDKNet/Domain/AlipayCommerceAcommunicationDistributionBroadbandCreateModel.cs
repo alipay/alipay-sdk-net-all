@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class AlipayCommerceAcommunicationDistributionBroadbandCreateModel : AopObject
     {
         /// <summary>
+        /// 活动ID
+        /// </summary>
+        [XmlElement("active_id")]
+        public string ActiveId { get; set; }
+
+        /// <summary>
         /// 地址详情
         /// </summary>
         [XmlElement("address_detail")]
@@ -44,6 +50,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("contact_phone_number")]
         public string ContactPhoneNumber { get; set; }
+
+        /// <summary>
+        /// 发展人
+        /// </summary>
+        [XmlElement("developer_id")]
+        public string DeveloperId { get; set; }
 
         /// <summary>
         /// 区域编码

@@ -38,5 +38,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("event_id")]
         public string EventId { get; set; }
+
+        /// <summary>
+        /// 地区
+        /// </summary>
+        [XmlElement("region")]
+        public string Region { get; set; }
     }
 }

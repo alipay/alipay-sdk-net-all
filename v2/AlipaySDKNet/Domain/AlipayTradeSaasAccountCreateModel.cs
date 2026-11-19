@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class AlipayTradeSaasAccountCreateModel : AopObject
     {
         /// <summary>
+        /// SaaS客户ID
+        /// </summary>
+        [XmlElement("customer_id")]
+        public string CustomerId { get; set; }
+
+        /// <summary>
         /// 企业登记注册号；首次创建银行转账账户且未命中企业信息校验豁免时必填，中国大陆企业填写统一社会信用代码
         /// </summary>
         [XmlElement("enterprise_registration_no")]

@@ -28,7 +28,7 @@ namespace Aop.Api.Domain
         public string ChannelOrderId { get; set; }
 
         /// <summary>
-        /// 快递公司编码
+        /// 快递公司编码。传真实快递公司编码（如 SF，可经 alibaba.idle.logistics.companies.query 查询）走快递发货；传固定值 SELF_PICKUP 走自提、INTRA_CITY 走同城配送（均为无需物流发货/虚拟发货）
         /// </summary>
         [XmlElement("delivery_id")]
         public string DeliveryId { get; set; }
@@ -64,7 +64,7 @@ namespace Aop.Api.Domain
         public string SenderPhone { get; set; }
 
         /// <summary>
-        /// 快递单号
+        /// 快递单号。delivery_id 为真实快递公司编码时必填；为 SELF_PICKUP/INTRA_CITY 时可不传。示例：SF123123
         /// </summary>
         [XmlElement("waybill_id")]
         public string WaybillId { get; set; }

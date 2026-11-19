@@ -40,6 +40,12 @@ namespace Aop.Api.Domain
         public string ListType { get; set; }
 
         /// <summary>
+        /// 股票上市首日日期，Unix 毫秒时间戳；仅在码表提供该日期时返回。
+        /// </summary>
+        [XmlElement("listed_first_date")]
+        public long ListedFirstDate { get; set; }
+
+        /// <summary>
         /// 市场
         /// </summary>
         [XmlElement("market")]

@@ -32,5 +32,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("external_delegation_id")]
         public string ExternalDelegationId { get; set; }
+
+        /// <summary>
+        /// 个人签约产品码，与“委托代买任务申请接口”的该值保持一致，商户可咨询技术支持。
+        /// </summary>
+        [XmlElement("personal_product_code")]
+        public string PersonalProductCode { get; set; }
     }
 }

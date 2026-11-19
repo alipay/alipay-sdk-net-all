@@ -1,5 +1,6 @@
 using System;
 using System.Xml.Serialization;
+using System.Collections.Generic;
 
 namespace Aop.Api.Domain
 {
@@ -38,6 +39,13 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("pre_auth_audit_status_msg")]
         public string PreAuthAuditStatusMsg { get; set; }
+
+        /// <summary>
+        /// null
+        /// </summary>
+        [XmlArray("pre_auth_info_list")]
+        [XmlArrayItem("insurance_pre_auth_info")]
+        public List<InsurancePreAuthInfo> PreAuthInfoList { get; set; }
 
         /// <summary>
         /// 预授权申请单号

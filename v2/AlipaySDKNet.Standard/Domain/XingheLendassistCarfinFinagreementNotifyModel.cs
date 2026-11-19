@@ -40,5 +40,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("out_lend_apply_no")]
         public string OutLendApplyNo { get; set; }
+
+        /// <summary>
+        /// LEND=支用协议(缺省默认) CREDIT=授信场景（征信授权协议）
+        /// </summary>
+        [XmlElement("scene")]
+        public string Scene { get; set; }
     }
 }

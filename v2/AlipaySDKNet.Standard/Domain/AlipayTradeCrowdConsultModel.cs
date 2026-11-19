@@ -24,6 +24,13 @@ namespace Aop.Api.Domain
         public List<string> ConsultCrowdList { get; set; }
 
         /// <summary>
+        /// 人群推送接口淘侧ab实验切流标识
+        /// </summary>
+        [XmlArray("experiment_flag")]
+        [XmlArrayItem("experiment_object")]
+        public List<ExperimentObject> ExperimentFlag { get; set; }
+
+        /// <summary>
         /// 用于标记支付宝用户在应用下的唯一标识
         /// </summary>
         [XmlElement("open_id")]

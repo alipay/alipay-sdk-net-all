@@ -16,10 +16,22 @@ namespace Aop.Api.Domain
         public string CityCode { get; set; }
 
         /// <summary>
+        /// 苹果设备标识符
+        /// </summary>
+        [XmlElement("idfa")]
+        public string Idfa { get; set; }
+
+        /// <summary>
         /// 线路code
         /// </summary>
         [XmlElement("line_code")]
         public string LineCode { get; set; }
+
+        /// <summary>
+        /// 安卓设备标识符
+        /// </summary>
+        [XmlElement("oaid")]
+        public string Oaid { get; set; }
 
         /// <summary>
         /// 地铁站名称

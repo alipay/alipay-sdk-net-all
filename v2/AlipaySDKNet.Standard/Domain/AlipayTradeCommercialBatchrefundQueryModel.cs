@@ -10,7 +10,7 @@ namespace Aop.Api.Domain
     public class AlipayTradeCommercialBatchrefundQueryModel : AopObject
     {
         /// <summary>
-        /// 批量退款请求单号
+        /// 退款请求单号
         /// </summary>
         [XmlElement("request_no")]
         public string RequestNo { get; set; }

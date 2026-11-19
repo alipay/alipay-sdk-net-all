@@ -16,6 +16,18 @@ namespace Aop.Api.Domain
         public string AgreementCode { get; set; }
 
         /// <summary>
+        /// 查询地区的城市名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+        /// </summary>
+        [XmlElement("city")]
+        public string City { get; set; }
+
+        /// <summary>
+        /// 查询地区的区县名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+        /// </summary>
+        [XmlElement("district")]
+        public string District { get; set; }
+
+        /// <summary>
         /// 以今天为起点的需要预测天数,范围为 1 到 16 之间的整数，输入1则表示仅查询今天预测数据
         /// </summary>
         [XmlElement("forecast_days")]
@@ -38,6 +50,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("past_days")]
         public long PastDays { get; set; }
+
+        /// <summary>
+        /// 查询地区的省份名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+        /// </summary>
+        [XmlElement("province")]
+        public string Province { get; set; }
 
         /// <summary>
         /// 请求ID

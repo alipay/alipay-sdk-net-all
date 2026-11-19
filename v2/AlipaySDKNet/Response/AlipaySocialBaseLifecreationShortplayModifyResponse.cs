@@ -1,5 +1,6 @@
 using System;
 using System.Xml.Serialization;
+using Aop.Api.Domain;
 
 namespace Aop.Api.Response
 {
@@ -13,6 +14,12 @@ namespace Aop.Api.Response
         /// </summary>
         [XmlElement("album_id")]
         public string AlbumId { get; set; }
+
+        /// <summary>
+        /// 成本分布图片识别结果（仅识别执行成功时填充；未传 cost_distribution 时为 null）
+        /// </summary>
+        [XmlElement("cost_distribution_ocr_result")]
+        public CostDistributionOcrResultNode CostDistributionOcrResult { get; set; }
 
         /// <summary>
         /// 新版本号（每次编辑 +1）

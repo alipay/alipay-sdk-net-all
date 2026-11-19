@@ -67,16 +67,34 @@ namespace Aop.Api.Domain
         public string PayType { get; set; }
 
         /// <summary>
+        /// 餐厅id
+        /// </summary>
+        [XmlElement("restaurant_id")]
+        public string RestaurantId { get; set; }
+
+        /// <summary>
         /// 订单发生的餐厅名称
         /// </summary>
         [XmlElement("restaurant_name")]
         public string RestaurantName { get; set; }
 
         /// <summary>
+        /// 商户id
+        /// </summary>
+        [XmlElement("shop_id")]
+        public string ShopId { get; set; }
+
+        /// <summary>
         /// 产生订单的档口名称
         /// </summary>
         [XmlElement("shop_name")]
         public string ShopName { get; set; }
+
+        /// <summary>
+        /// 不传是雄伟，kuaie表示快鳄
+        /// </summary>
+        [XmlElement("source")]
+        public string Source { get; set; }
 
         /// <summary>
         /// 终端订单号

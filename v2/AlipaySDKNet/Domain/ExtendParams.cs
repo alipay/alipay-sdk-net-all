@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class ExtendParams : AopObject
     {
         /// <summary>
+        /// 周期交易签约并支付，在仅支付的时候，使用备用订单标题和金额
+        /// </summary>
+        [XmlElement("alternate_order_info")]
+        public string AlternateOrderInfo { get; set; }
+
+        /// <summary>
         /// 卡类型
         /// </summary>
         [XmlElement("card_type")]

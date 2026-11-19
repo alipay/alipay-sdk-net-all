@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string ExpressmanAlipayLogonId { get; set; }
 
         /// <summary>
+        /// 商户签约协议号：商户系统内"同一商户、同一用户、同一产品码、同一签约场景"下唯一的签约号。
+        /// </summary>
+        [XmlElement("external_agreement_no")]
+        public string ExternalAgreementNo { get; set; }
+
+        /// <summary>
         /// 物流产品配置生成，用于标识物流业务场景以及执行的动作
         /// </summary>
         [XmlElement("logistics_biz_scene_action")]

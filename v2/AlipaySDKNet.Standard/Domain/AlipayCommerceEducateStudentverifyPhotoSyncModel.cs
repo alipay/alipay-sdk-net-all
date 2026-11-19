@@ -22,9 +22,15 @@ namespace Aop.Api.Domain
         public string OutStudentId { get; set; }
 
         /// <summary>
-        /// 注册底片地址AFTS _URL
+        /// 注册底片地址AFTS _URL 当前字段已废弃(该字段有数据泄漏风险，安全组要求废弃，已采用新字段process_file_id代替)
         /// </summary>
         [XmlElement("photo_url")]
         public string PhotoUrl { get; set; }
+
+        /// <summary>
+        /// 注册底片地址AFTS的FileID
+        /// </summary>
+        [XmlElement("process_file_id")]
+        public string ProcessFileId { get; set; }
     }
 }

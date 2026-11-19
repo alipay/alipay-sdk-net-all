@@ -11,6 +11,12 @@ namespace Aop.Api.Domain
     public class MarketingPromotionOrderInfo : AopObject
     {
         /// <summary>
+        /// 详细地址
+        /// </summary>
+        [XmlElement("address")]
+        public string Address { get; set; }
+
+        /// <summary>
         /// 预估金额（固定值）单位为元
         /// </summary>
         [XmlElement("assess_amount")]
@@ -95,6 +101,12 @@ namespace Aop.Api.Domain
         public string InspectQuantity { get; set; }
 
         /// <summary>
+        /// 纬度
+        /// </summary>
+        [XmlElement("latitude")]
+        public string Latitude { get; set; }
+
+        /// <summary>
         /// 物流单号
         /// </summary>
         [XmlElement("logistics_bill_no")]
@@ -105,6 +117,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("logistics_platform")]
         public string LogisticsPlatform { get; set; }
+
+        /// <summary>
+        /// 经度
+        /// </summary>
+        [XmlElement("longitude")]
+        public string Longitude { get; set; }
 
         /// <summary>
         /// 用于标记支付宝用户在应用下的唯一标识

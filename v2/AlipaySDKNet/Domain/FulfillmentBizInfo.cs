@@ -74,5 +74,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("registration_green_channel")]
         public FulfillmentBizVO RegistrationGreenChannel { get; set; }
+
+        /// <summary>
+        /// SOS救援信息
+        /// </summary>
+        [XmlElement("sos_info")]
+        public SosInfo SosInfo { get; set; }
     }
 }

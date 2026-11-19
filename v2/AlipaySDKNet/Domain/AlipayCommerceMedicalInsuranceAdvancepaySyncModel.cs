@@ -11,6 +11,12 @@ namespace Aop.Api.Domain
     public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel : AopObject
     {
         /// <summary>
+        /// 本次追加的垫付金额，单位：元
+        /// </summary>
+        [XmlElement("add_apply_amount")]
+        public string AddApplyAmount { get; set; }
+
+        /// <summary>
         /// 垫付申请结果描述。垫付申请失败时，需给出失败原因
         /// </summary>
         [XmlElement("advance_apply_desc")]
@@ -106,6 +112,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("out_hospital_id")]
         public string OutHospitalId { get; set; }
+
+        /// <summary>
+        /// 本次追偿的垫付金额，单位：元，保留两位小数
+        /// </summary>
+        [XmlElement("pending_balance_amount")]
+        public string PendingBalanceAmount { get; set; }
 
         /// <summary>
         /// 垫资对应保司的用户保单号，如垫资的实际理赔保司为众安，那么该保单号为众安对应的保单号

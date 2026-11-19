@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string ActivityId { get; set; }
 
         /// <summary>
+        /// 活动类型
+        /// </summary>
+        [XmlElement("activity_type")]
+        public string ActivityType { get; set; }
+
+        /// <summary>
         /// 报告正文(Markdown)
         /// </summary>
         [XmlElement("content_markdown")]

@@ -28,6 +28,18 @@ namespace Aop.Api.Domain
         public string Order { get; set; }
 
         /// <summary>
+        /// 列车第二趟预计到达该站的时间，单位：秒。当前站点为 0 表示列车已到站/即将到站。
+        /// </summary>
+        [XmlElement("second_est_time_in_sec")]
+        public long SecondEstTimeInSec { get; set; }
+
+        /// <summary>
+        /// 列车第二趟在该站的停靠时刻，格式为 hh:mm
+        /// </summary>
+        [XmlElement("second_train_stop_time")]
+        public string SecondTrainStopTime { get; set; }
+
+        /// <summary>
         /// 站点编码
         /// </summary>
         [XmlElement("station_code")]

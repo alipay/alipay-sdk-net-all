@@ -172,5 +172,11 @@ namespace Aop.Api.Response
         /// </summary>
         [XmlElement("user_id")]
         public string UserId { get; set; }
+
+        /// <summary>
+        /// 虚拟履约账户信息
+        /// </summary>
+        [XmlElement("virtual_deliver_info")]
+        public VirtualDeliverInfoVO VirtualDeliverInfo { get; set; }
     }
 }

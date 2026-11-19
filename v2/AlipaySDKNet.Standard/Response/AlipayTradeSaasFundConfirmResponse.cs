@@ -39,6 +39,12 @@ namespace Aop.Api.Response
         public string FundNo { get; set; }
 
         /// <summary>
+        /// 原入金机构打款备注，有值时原文返回，保留空白，不参与认款匹配。
+        /// </summary>
+        [XmlElement("inst_remark")]
+        public string InstRemark { get; set; }
+
+        /// <summary>
         /// SaaS交易主单号。无订单认款时由SaaS根据资金流水补建。
         /// </summary>
         [XmlElement("order_no")]

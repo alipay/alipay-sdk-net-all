@@ -17,6 +17,12 @@ namespace Aop.Api.Domain
         public string AgreementNo { get; set; }
 
         /// <summary>
+        /// 协议链接
+        /// </summary>
+        [XmlElement("agreement_url")]
+        public string AgreementUrl { get; set; }
+
+        /// <summary>
         /// 版本，默认1.0
         /// </summary>
         [XmlElement("agreement_version")]

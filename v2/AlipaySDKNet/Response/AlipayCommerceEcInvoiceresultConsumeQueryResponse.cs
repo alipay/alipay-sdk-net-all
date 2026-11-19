@@ -59,6 +59,12 @@ namespace Aop.Api.Response
         public string FailMessage { get; set; }
 
         /// <summary>
+        /// 行业特定要素
+        /// </summary>
+        [XmlElement("industry_specific_info")]
+        public IndustrySpecificInfo IndustrySpecificInfo { get; set; }
+
+        /// <summary>
         /// 发票总金额（单位：元）
         /// </summary>
         [XmlElement("invoice_amount")]

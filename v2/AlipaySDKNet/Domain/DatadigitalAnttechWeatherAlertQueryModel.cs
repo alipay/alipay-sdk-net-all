@@ -16,6 +16,18 @@ namespace Aop.Api.Domain
         public string AgreementCode { get; set; }
 
         /// <summary>
+        /// 查询地区的城市名称，支持全称或简称。
+        /// </summary>
+        [XmlElement("city")]
+        public string City { get; set; }
+
+        /// <summary>
+        /// 查询地区的区县名称，支持全称或简称。
+        /// </summary>
+        [XmlElement("district")]
+        public string District { get; set; }
+
+        /// <summary>
         /// 纬度，表示地理位置的纬度坐标，单位为度
         /// </summary>
         [XmlElement("latitude")]
@@ -26,6 +38,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("longitude")]
         public string Longitude { get; set; }
+
+        /// <summary>
+        /// 查询地区的省份名称，支持全称或简称。
+        /// </summary>
+        [XmlElement("province")]
+        public string Province { get; set; }
 
         /// <summary>
         /// 请求 ID

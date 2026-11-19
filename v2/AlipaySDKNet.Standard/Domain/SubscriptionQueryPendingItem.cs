@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class SubscriptionQueryPendingItem : AopObject
     {
         /// <summary>
+        /// 续费模式代表用户后续续费的支付方式，只在订阅的聚合收银模式下才会返回该字段
+        /// </summary>
+        [XmlElement("charge_mode")]
+        public string ChargeMode { get; set; }
+
+        /// <summary>
         /// 创建时间
         /// </summary>
         [XmlElement("created")]

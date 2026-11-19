@@ -34,6 +34,12 @@ namespace Aop.Api.Domain
         public string Gender { get; set; }
 
         /// <summary>
+        /// 服务者定位
+        /// </summary>
+        [XmlElement("location_info")]
+        public LocationInfoDTO LocationInfo { get; set; }
+
+        /// <summary>
         /// 护士ID
         /// </summary>
         [XmlElement("nurse_id")]
@@ -68,6 +74,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("out_biz_no")]
         public string OutBizNo { get; set; }
+
+        /// <summary>
+        /// 1:护士 2:骑手 默认为：1
+        /// </summary>
+        [XmlElement("server_type")]
+        public string ServerType { get; set; }
 
         /// <summary>
         /// SAAS订单ID

@@ -35,5 +35,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("link")]
         public string Link { get; set; }
+
+        /// <summary>
+        /// 样本编码
+        /// </summary>
+        [XmlElement("sample_code")]
+        public string SampleCode { get; set; }
     }
 }

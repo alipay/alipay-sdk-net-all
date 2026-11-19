@@ -140,5 +140,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("user_type")]
         public string UserType { get; set; }
+
+        /// <summary>
+        /// 1对公 2 对私
+        /// </summary>
+        [XmlElement("withdraw_account_type")]
+        public string WithdrawAccountType { get; set; }
     }
 }

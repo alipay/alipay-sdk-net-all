@@ -181,6 +181,18 @@ namespace Aop.Api.Domain
         public bool PtProvideVenueAndEquipment { get; set; }
 
         /// <summary>
+        /// 购买完成文案
+        /// </summary>
+        [XmlElement("purchase_complete_text")]
+        public string PurchaseCompleteText { get; set; }
+
+        /// <summary>
+        /// 购买开关
+        /// </summary>
+        [XmlElement("purchase_switch")]
+        public bool PurchaseSwitch { get; set; }
+
+        /// <summary>
         /// 关联程度
         /// </summary>
         [XmlElement("relation_degree")]
@@ -249,7 +261,7 @@ namespace Aop.Api.Domain
         public long VcMinutes { get; set; }
 
         /// <summary>
-        /// 视频课-有效期单位，月或年
+        /// 视频课-有效期单位，日或月或年
         /// </summary>
         [XmlElement("vc_validity_unit")]
         public string VcValidityUnit { get; set; }

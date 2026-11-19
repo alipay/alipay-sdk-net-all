@@ -16,6 +16,12 @@ namespace Aop.Api.Domain
         public string AlipayAccount { get; set; }
 
         /// <summary>
+        /// 商户号
+        /// </summary>
+        [XmlElement("alipay_pid")]
+        public string AlipayPid { get; set; }
+
+        /// <summary>
         /// 时间格式yyyy-MM-dd
         /// </summary>
         [XmlElement("biz_date")]
@@ -38,6 +44,12 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("cut_amount_format")]
         public string CutAmountFormat { get; set; }
+
+        /// <summary>
+        /// 账户id
+        /// </summary>
+        [XmlElement("principal_id")]
+        public string PrincipalId { get; set; }
 
         /// <summary>
         /// 商家名称

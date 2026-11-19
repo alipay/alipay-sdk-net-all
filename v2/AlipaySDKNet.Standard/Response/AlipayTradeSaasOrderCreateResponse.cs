@@ -34,6 +34,12 @@ namespace Aop.Api.Response
         public SaasAccountInfo SaasAccountInfo { get; set; }
 
         /// <summary>
+        /// 本次交易按需静默创建的SaaS客户信息
+        /// </summary>
+        [XmlElement("saas_customer_info")]
+        public SaasCustomerInfo SaasCustomerInfo { get; set; }
+
+        /// <summary>
         /// 银行渠道交易号。仅在显式单选银行转账且同步创单成功时返回。
         /// </summary>
         [XmlElement("trade_no")]

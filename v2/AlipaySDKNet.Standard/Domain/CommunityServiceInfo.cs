@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class CommunityServiceInfo : AopObject
     {
         /// <summary>
+        /// 预缴开关
+        /// </summary>
+        [XmlElement("prepay_enabled")]
+        public bool PrepayEnabled { get; set; }
+
+        /// <summary>
         /// 服务类型 "THIRD_PARTY_COMMUNITY_JIAOFEI", "THIRD_PARTY","物业缴费" "CENTRAL_SCAN_CODE_PASS", "SCAN_CODE_PASS","扫码通行联动门禁" "OPEN_SESAME", "SCAN_CODE_PASS","扫码通行无门禁" "H5_SCAN_CODE_PASS", "SCAN_CODE_PASS","扫码通行内部H5模式"
         /// </summary>
         [XmlElement("service_type")]

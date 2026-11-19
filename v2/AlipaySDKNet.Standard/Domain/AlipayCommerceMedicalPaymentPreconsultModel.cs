@@ -52,7 +52,7 @@ namespace Aop.Api.Domain
         public string UserCertNo { get; set; }
 
         /// <summary>
-        /// 当传入了证件号时，用来判断证件号类型，本期只支持身份证号
+        /// 当传入了证件号时，用来判断证件号类型，本人支持身份证号、港澳台居民通行证、港澳台居民居住证、外国人永久居留证，亲情支付只支持身份证号
         /// </summary>
         [XmlElement("user_cert_type")]
         public string UserCertType { get; set; }

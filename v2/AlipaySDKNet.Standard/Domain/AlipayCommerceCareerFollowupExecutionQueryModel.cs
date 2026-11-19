@@ -16,7 +16,7 @@ namespace Aop.Api.Domain
         public string ExecutionNo { get; set; }
 
         /// <summary>
-        /// 客户业务单号，任务定位键。
+        /// 三方业务单号，任务定位键。
         /// </summary>
         [XmlElement("out_biz_no")]
         public string OutBizNo { get; set; }

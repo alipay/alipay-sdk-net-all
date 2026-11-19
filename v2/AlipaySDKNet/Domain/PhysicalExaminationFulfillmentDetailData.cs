@@ -28,6 +28,12 @@ namespace Aop.Api.Domain
         public string BirthDate { get; set; }
 
         /// <summary>
+        /// USER_INITIATED
+        /// </summary>
+        [XmlElement("cancel_reason")]
+        public string CancelReason { get; set; }
+
+        /// <summary>
         /// 格式:yyyy-MM-dd HH:mm:ss
         /// </summary>
         [XmlElement("cancel_time")]
@@ -86,6 +92,18 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("phone")]
         public string Phone { get; set; }
+
+        /// <summary>
+        /// xxxx
+        /// </summary>
+        [XmlElement("report_pdf")]
+        public string ReportPdf { get; set; }
+
+        /// <summary>
+        /// 报告查询链接
+        /// </summary>
+        [XmlElement("report_query_url")]
+        public string ReportQueryUrl { get; set; }
 
         /// <summary>
         /// 如:浙江省杭州市

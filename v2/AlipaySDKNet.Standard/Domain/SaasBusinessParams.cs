@@ -26,5 +26,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("saas_ebank_inst_id")]
         public string SaasEbankInstId { get; set; }
+
+        /// <summary>
+        /// 支持接入方传自有的企业认证链接，准入后会在聚合收银台展示
+        /// </summary>
+        [XmlElement("saas_enterprise_auth_url")]
+        public string SaasEnterpriseAuthUrl { get; set; }
     }
 }

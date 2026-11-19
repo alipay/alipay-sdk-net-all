@@ -38,5 +38,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("risk_assessment_price")]
         public string RiskAssessmentPrice { get; set; }
+
+        /// <summary>
+        /// 风控评估方案ID
+        /// </summary>
+        [XmlElement("risk_scheme_id")]
+        public string RiskSchemeId { get; set; }
     }
 }

@@ -64,6 +64,12 @@ namespace Aop.Api.Domain
         public string OutBillUrl { get; set; }
 
         /// <summary>
+        /// 1.预缴开关，只有物业缴费开通预缴服务才需传入该字段。不需要开通或其他服务无需传入该字段； 2.物业缴费传值时进入免审通道，调用里有实际变化的字段只有 prepay_enabled 一个，即其他审核字段传了但值和现值一样（无实际变化）。
+        /// </summary>
+        [XmlElement("prepay_enabled")]
+        public bool PrepayEnabled { get; set; }
+
+        /// <summary>
         /// 服务结束时间，格式：yyyy-MM-dd HH:mm:ss（精度只到日期）
         /// </summary>
         [XmlElement("service_end")]

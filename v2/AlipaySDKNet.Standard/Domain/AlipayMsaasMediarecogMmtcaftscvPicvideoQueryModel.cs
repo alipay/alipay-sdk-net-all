@@ -10,6 +10,12 @@ namespace Aop.Api.Domain
     public class AlipayMsaasMediarecogMmtcaftscvPicvideoQueryModel : AopObject
     {
         /// <summary>
+        /// 服务商id
+        /// </summary>
+        [XmlElement("merchant_pid")]
+        public string MerchantPid { get; set; }
+
+        /// <summary>
         /// 请求Id
         /// </summary>
         [XmlElement("request_id")]

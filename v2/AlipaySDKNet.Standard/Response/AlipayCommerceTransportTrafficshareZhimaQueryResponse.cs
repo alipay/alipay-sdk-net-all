@@ -33,6 +33,12 @@ namespace Aop.Api.Response
         public string DeductAgreementId { get; set; }
 
         /// <summary>
+        /// 营销信息
+        /// </summary>
+        [XmlElement("marketing_tips")]
+        public string MarketingTips { get; set; }
+
+        /// <summary>
         /// 用户ID
         /// </summary>
         [XmlElement("open_id")]

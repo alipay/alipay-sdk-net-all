@@ -189,6 +189,12 @@ namespace Aop.Api.Domain
         public List<IndustryInvoiceRealPropertyBusiness> RealPropertyBusinessList { get; set; }
 
         /// <summary>
+        /// 减按征收类型
+        /// </summary>
+        [XmlElement("reduced_tax_rate_type")]
+        public string ReducedTaxRateType { get; set; }
+
+        /// <summary>
         /// 加油站开票参数（含开票环节/加油卡发票号码列表/加油站特定要素明细）
         /// </summary>
         [XmlElement("refined_oil_gas_station")]
@@ -255,7 +261,7 @@ namespace Aop.Api.Domain
         public string TaxNo { get; set; }
 
         /// <summary>
-        /// 交易信息列表,当前仅支持单个交易,交易渠道仅支持支付宝-ALIPAY
+        /// 交易信息列表,当前仅支持单个交易,交易渠道仅支持支付宝-ALIPAY和加油卡-GAS_CARD
         /// </summary>
         [XmlArray("trade_list")]
         [XmlArrayItem("industry_invoice_trade_info")]

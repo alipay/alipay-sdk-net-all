@@ -32,5 +32,11 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("page_size")]
         public long PageSize { get; set; }
+
+        /// <summary>
+        /// 尾款id
+        /// </summary>
+        [XmlElement("tail_payment_id")]
+        public string TailPaymentId { get; set; }
     }
 }

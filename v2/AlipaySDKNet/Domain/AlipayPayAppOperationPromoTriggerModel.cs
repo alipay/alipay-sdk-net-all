@@ -46,6 +46,12 @@ namespace Aop.Api.Domain
         public string PayOperationInfo { get; set; }
 
         /// <summary>
+        /// 指定营销参数信息，如指定标签。
+        /// </summary>
+        [XmlElement("promo_params")]
+        public string PromoParams { get; set; }
+
+        /// <summary>
         /// 请求id
         /// </summary>
         [XmlElement("request_id")]

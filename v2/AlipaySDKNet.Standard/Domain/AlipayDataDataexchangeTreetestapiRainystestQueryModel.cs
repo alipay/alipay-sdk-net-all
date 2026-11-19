@@ -26,5 +26,17 @@ namespace Aop.Api.Domain
         /// </summary>
         [XmlElement("demo_0525")]
         public string Demo0525 { get; set; }
+
+        /// <summary>
+        /// test case
+        /// </summary>
+        [XmlElement("demo_firest_ref")]
+        public RainyComplexTypesTheFirst DemoFirestRef { get; set; }
+
+        /// <summary>
+        /// 测试数据
+        /// </summary>
+        [XmlElement("demo_ref")]
+        public RainyComplexTypesTheSixth DemoRef { get; set; }
     }
 }
